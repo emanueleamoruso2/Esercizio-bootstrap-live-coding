@@ -1,0 +1,321 @@
+:root{
+--w:rgb(250,250,250);
+--yl:rgb(218, 204, 14);
+--vl:rgb(34, 7, 61);
+}
+
+.bg-w{
+background-color: var(--w);}
+
+.bg-yl{
+background-color: var(--yl);
+}
+
+.bg-vl{
+background-color: var(--vl);
+}
+
+.text-w{
+color: var(--w);
+}
+
+.text-yl{
+color: var(--yl);
+}
+
+.bold{
+font-weight: 700;}
+
+h1,h2,h3,h4,h5,.h1,.h2,.h3,.h4,.h5,p{
+color: var(--w);}
+
+/* Header */
+
+.header-custom{
+background-image: url(./media/bg-1.jpg);
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+min-height: 75vh;
+}
+
+.logo{
+width: 130px;
+}
+
+.h1-custom{
+font-weight: 700;
+line-height: 70px;
+}
+
+.calendar-custom{
+font-size: 50px;
+}
+
+.button-custom{
+border: 1px solid var(--yl);
+}
+
+.button-custom:hover{
+background-color: var(--yl);
+color: black;
+}
+
+.img-custom{
+height: 450px;
+}
+
+
+/* seconda parte */
+.second-part{
+background-image: 
+linear-gradient(rgb(32, 6, 58),rgb(34, 7, 61));
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+min-height: 50vh;}
+
+.img-custom2{
+height: 400px;
+width: 300px;
+margin-left: 290px;
+}
+
+.third-part{
+background-image: url(./media/bg-2.jpg);
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+min-height: 75vh;}
+
+/* Terza Parte */
+.name_input{
+background-color: transparent;
+border-bottom: 2px solid  rgb(225, 1, 245);
+border-top: none;
+border-left: none;
+border-right: none;
+border-radius: 0%;
+}
+
+.input{
+background-color: transparent;
+border-bottom: 2px solid  rgb(225, 1, 245) ;
+border-top: none;
+border-left: none;
+border-right: none;
+border-radius: 0%;
+}
+
+.pre-fix{
+width: 25%;
+}
+
+.fix{
+width: 75%;}
+
+.button-custom2{
+border: 1px solid var(--yl);
+background-color: var(--yl);
+color: black;
+margin-bottom: 10px;
+}
+
+.button-custom2:hover{
+background-color: VAR(--yl);}
+
+.form-container{
+background-color: var(--vl);
+border-top-left-radius: 3%;
+border-top-right-radius: 3%;
+border-bottom-left-radius: 3%;
+border-bottom-right-radius: 3%;
+min-height: 70vh;
+width: 23vw;
+position:relative;
+top: 60px;
+}
+
+.ph::placeholder {
+  color: rgb(80, 75, 75);
+  opacity: 1; /* Firefox */
+}
+
+.webinar-custom{
+font-size: 50px;
+border-radius: 50%;
+background-color: var(--yl);
+color: var(--vl);
+width: 80px;
+height: 80px;
+}
+
+/* QUARTA PARTE */
+
+.fourth-part{
+background-image: 
+linear-gradient(rgb(15, 1, 29),rgb(15, 1, 29));
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+min-height: 50vh;}
+
+.future_aulab{
+width: 350px;
+height: 350px;
+}
+
+.row-custom{
+  padding: 80px 80px;
+}
+
+.lato-destro{
+margin-left: -100px;
+}
+
+.paragrafo-4{
+color: var(--yl);
+}
+
+/* QUINTA PARTE */
+.fifty-part{
+background-image: url(./media/bg-3.jpg);
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+min-height: 90vh;
+}
+
+.testo-giallo{
+color: var(--yl);
+}
+
+.docente{
+width: 400px;}
+
+.presentation{
+padding-right: 150px;
+}
+
+@media screen and (max-width:1500px){
+.h1-custom{
+font-weight: 700;
+line-height: 45px;
+}
+.header-custom{
+min-height: 50vh;
+}
+.img-custom{
+height: 300px;
+}
+.img-custom2{
+height: 400px;
+width: 300px;
+display: block;
+margin-left: auto;
+margin-right: auto;
+}
+.form-container{
+background-color: var(--vl);
+border-top-left-radius: 3%;
+border-top-right-radius: 3%;
+border-bottom-left-radius: 3%;
+border-bottom-right-radius: 3%;
+width:50%;
+}
+.row-custom{
+  padding: 0px 0px;
+}
+.lato-destro{
+margin-left: 0px;
+}
+.fourth-part{
+background-image: 
+linear-gradient(rgb(15, 1, 29),rgb(15, 1, 29));
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+min-height: 50vh;}
+
+.future_aulab{
+width: 300px;
+height: 300px;
+display: block;
+margin-left: auto;
+margin-right: auto;
+margin-top: auto;
+margin-bottom: auto;
+padding-top: 0px;
+}
+
+.row-custom{
+  padding: 0px 0px;
+}
+.presentation{
+align-items: start;
+padding-right: 0px;
+justify-content: center;
+}
+
+.padding-max-1500{
+padding-top: 60px;}
+}
+
+
+
+@media screen and (max-width:700px){
+.h1-custom{
+font-weight: 700;
+line-height: 35px;
+}
+.header-custom{
+min-height: 50vh;
+}
+.img-custom{
+height: 300px;
+}
+.img-custom2{
+height: 400px;
+width: 300px;
+display: block;
+margin-left: auto;
+margin-right: auto;
+}
+.form-container{
+background-color: var(--vl);
+border-top-left-radius: 3%;
+border-top-right-radius: 3%;
+border-bottom-left-radius: 3%;
+border-bottom-right-radius: 3%;
+width: 75%;
+}
+.row-custom{
+  padding: 0px 0px;
+}
+.lato-destro{
+margin-left: 0px;
+}
+.fourth-part{
+background-image: 
+linear-gradient(rgb(15, 1, 29),rgb(15, 1, 29));
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+min-height: 70vh;}
+
+.future_aulab{
+width: 300px;
+height: 300px;
+display: block;
+margin-left: auto;
+margin-right: auto;
+}
+
+.row-custom{
+  padding: 0px 0px;
+}
+.presentation{
+align-items: center;
+padding-right: 0px;
+}
+}
